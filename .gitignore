@@ -1,0 +1,4 @@
+data/output/
+moulinette
+__pycache__/
+.mypy_cache/ 
